@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:id="@+id/constraint"
+    android:layout_marginBottom="10dp"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/card1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_margin="8dp"
+        app:cardBackgroundColor="#D5D2D1"
+        app:cardCornerRadius="18dp"
+        app:cardElevation="12dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/constraint">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+        <LinearLayout
+            android:padding="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <TextView
+             android:layout_marginStart="5dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Vendor  Name  ->"
+                android:textColor="@color/black"
+                android:textSize="17sp"
+                />
+            <TextView
+                android:textStyle="bold"
+               android:layout_marginStart="10dp"
+                android:id="@+id/vendorname"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ashmit"
+                android:textColor="@color/black"
+                android:textSize="17sp"
+                />
+
+        </LinearLayout>
+
+            <LinearLayout
+            android:padding="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <TextView
+             android:layout_marginStart="5dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Food  Name  ->"
+                android:textColor="@color/black"
+                android:textSize="17sp"
+                />
+            <TextView
+                android:textStyle="bold"
+               android:layout_marginStart="10dp"
+                android:id="@+id/foodname"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Rice"
+                android:textColor="@color/black"
+                android:textSize="17sp"
+                />
+
+        </LinearLayout>
+            <LinearLayout
+            android:padding="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <TextView
+             android:layout_marginStart="5dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Quantity  ->"
+                android:textColor="@color/black"
+                android:textSize="17sp"
+                />
+            <TextView
+                android:textStyle="bold"
+               android:layout_marginStart="10dp"
+                android:id="@+id/quantity3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="2"
+                android:textColor="@color/black"
+                android:textSize="17sp"
+                />
+                <TextView
+                android:textStyle="bold"
+               android:layout_marginStart="5dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="kg"
+                android:textColor="@color/black"
+                android:textSize="17sp"
+                />
+
+        </LinearLayout>
+
+            <LinearLayout
+            android:padding="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <TextView
+             android:layout_marginStart="5dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Vendor Contact  ->"
+                android:textColor="@color/black"
+                android:textSize="17sp"
+                />
+            <TextView
+                android:textStyle="bold"
+               android:layout_marginStart="10dp"
+                android:id="@+id/contact"
+                android:inputType="phone"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="4348738"
+                android:textColor="@color/black"
+                android:textSize="17sp"
+                />
+
+        </LinearLayout> <LinearLayout
+            android:padding="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <TextView
+             android:layout_marginStart="5dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="PickUp Address  ->"
+                android:textColor="@color/black"
+                android:textSize="17sp"
+                />
+            <TextView
+                android:textStyle="bold"
+               android:layout_marginStart="10dp"
+                android:id="@+id/pickupaddress"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:inputType="textMultiLine"
+                android:text="iowhfiowehiofew"
+                android:textColor="@color/black"
+                android:textSize="17sp"
+                />
+
+        </LinearLayout><LinearLayout
+            android:padding="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <TextView
+             android:layout_marginStart="5dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Posted At ->"
+                android:textColor="@color/black"
+                android:textSize="17sp"
+                />
+            <TextView
+                android:textStyle="bold"
+               android:layout_marginStart="10dp"
+                android:id="@+id/timestamp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:inputType="textMultiLine"
+                android:text="12pm"
+                android:textColor="@color/black"
+                android:textSize="17sp"
+                />
+
+        </LinearLayout>
+            <LinearLayout
+            android:padding="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <TextView
+             android:layout_marginStart="5dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Approx expiry Time in hours  ->"
+                android:textColor="@color/black"
+                android:textSize="17sp"
+                />
+            <TextView
+                android:textStyle="bold"
+               android:layout_marginStart="10dp"
+                android:id="@+id/expirytime1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="2"
+                android:textColor="@color/black"
+                android:textSize="17sp"
+                /> <TextView
+                android:textStyle="bold"
+               android:layout_marginStart="5dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="hr"
+                android:textColor="@color/black"
+                android:textSize="17sp"
+                />
+
+        </LinearLayout>
+            <TextView
+                android:textColor="@color/black"
+                android:padding="10dp"
+                android:layout_marginStart="5dp"
+                android:textSize="17sp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Food Images :"/>
+            <ImageView
+                android:padding="10dp"
+                android:id="@+id/foodimage"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/bowl"
+                />
+
+        <LinearLayout
+            android:padding="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <Button
+                android:id="@+id/accept"
+                android:layout_margin="10dp"
+                android:layout_weight="1"
+                android:padding="5dp"
+                android:layout_width="wrap_content"
+                android:textColor="@color/black"
+                android:layout_height="wrap_content"
+               android:background="@drawable/accept_button_bg"
+                app:backgroundTint="@null"
+                android:text="Accept"
+                />
+
+
+        </LinearLayout>
+        </LinearLayout>
+
+
+    </androidx.cardview.widget.CardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+
+    <item
+        android:id="@+id/home1"
+        android:icon="@drawable/ghar"
+        android:title="Home" />
+
+    <item
+        android:id="@+id/Recived1"
+        android:icon="@drawable/all"
+        android:title="Food Accepted" />
+
+    <item
+        android:id="@+id/profile1"
+        android:icon="@drawable/profile"
+        android:title="Profile" />
+
+</menu>
