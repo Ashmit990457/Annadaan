@@ -18,7 +18,7 @@ import android.view.View;
 import android.widget.Button;
 import android.widget.Toast;
 
-import androidx.cardview.widget.CardView;
+import com.google.android.material.card.MaterialCardView;
 
 import com.example.annadaan.databinding.ActivityMainBinding;
 
@@ -89,7 +89,7 @@ int vendorid=sp.getInt("vendor_id",-1);
     }
 
     private void cardanimation() {
-        CardView backcard=findViewById(R.id.back_card);
+        MaterialCardView backcard=findViewById(R.id.back_card);
         ObjectAnimator animator=ObjectAnimator.ofFloat(backcard,"translationX",0f,30f);
         animator.setDuration(2000);
         animator.setRepeatCount(ValueAnimator.INFINITE);

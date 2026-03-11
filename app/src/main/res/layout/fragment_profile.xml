@@ -1,254 +1,257 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:id="@+id/constraint"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:fillViewport="true"
+    android:background="?attr/colorSurface"
     tools:context=".VendorMainBottomFragments.ProfileFragment">
-    >
 
+    <LinearLayout
+        android:id="@+id/constraint"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
 
-        <androidx.cardview.widget.CardView
-
+        <!-- Profile Header Card -->
+        <com.google.android.material.card.MaterialCardView
             android:id="@+id/card1"
             android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:layout_gravity="center"
-            android:layout_margin="8dp"
-            app:cardBackgroundColor="#FFFFFF"
-            app:cardCornerRadius="18dp"
-            app:cardElevation="12dp"
-            app:layout_constraintEnd_toEndOf="parent"
-            app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintTop_toTopOf="@+id/constraint">
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="2dp"
+            app:cardBackgroundColor="?attr/colorSurface"
+            app:strokeColor="?attr/colorOutlineVariant"
+            app:strokeWidth="1dp">
+
             <LinearLayout
                 android:layout_width="match_parent"
-                android:layout_height="match_parent"
-                android:orientation="vertical">
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="24dp">
+
                 <ImageView
-                    android:padding="10dp"
-                    android:layout_marginTop="-10dp"
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
                     android:layout_gravity="center"
                     android:src="@drawable/profile"
-                    android:layout_marginBottom="-10dp"
-                    android:layout_width="150dp"
-                    android:layout_height="150dp"/>
+                    android:contentDescription="Profile" />
 
-                    <TextView
-                        android:padding="10dp"
-                        android:layout_gravity="center"
-                        android:textStyle="bold"
-                        android:layout_marginBottom="-10dp"
-                        android:id="@+id/vendorname"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="Ashmit"
-                        android:textColor="@color/black"
-                        android:textSize="25sp"
-                        />
-
-                <LinearLayout
-                    android:layout_marginTop="20dp"
-                    android:padding="10dp"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:orientation="horizontal">
-                    <TextView
-                        android:layout_marginStart="5dp"
-                        android:layout_width="170dp"
-                        android:layout_height="wrap_content"
-                        android:text="Business Name  ->"
-                        android:textColor="@color/black"
-                        android:textSize="17sp"
-                        />
-                    <TextView
-                        android:textStyle="bold"
-                        android:layout_marginStart="10dp"
-                        android:id="@+id/businessname"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="Annadaan"
-                        android:textColor="@color/black"
-                        android:textSize="17sp"
-                        />
-
-                </LinearLayout>
-                <LinearLayout
-                    android:padding="10dp"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:orientation="horizontal">
-                    <TextView
-                        android:layout_marginStart="5dp"
-                        android:layout_width="170dp"
-                        android:layout_height="wrap_content"
-                        android:text="Email ->"
-                        android:textColor="@color/black"
-                        android:textSize="17sp"
-                        />
-                    <TextView
-                        android:textStyle="bold"
-                        android:layout_marginStart="10dp"
-                        android:id="@+id/email1"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="ash@hmail.com"
-                        android:textColor="@color/black"
-                        android:textSize="17sp"
-                        />
-                    <TextView
-                        android:textStyle="bold"
-                        android:layout_marginStart="5dp"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="kg"
-                        android:textColor="@color/black"
-                        android:textSize="17sp"
-                        />
-
-                </LinearLayout>
-
-                <LinearLayout
-                    android:padding="10dp"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:orientation="horizontal">
-                    <TextView
-                        android:layout_marginStart="5dp"
-                        android:layout_width="170dp"
-                        android:layout_height="wrap_content"
-                        android:text="Vendor Contact  ->"
-                        android:textColor="@color/black"
-                        android:textSize="17sp"
-                        />
-                    <TextView
-                        android:textStyle="bold"
-                        android:layout_marginStart="10dp"
-                        android:id="@+id/contact"
-                        android:inputType="phone"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="4348738"
-                        android:textColor="@color/black"
-                        android:textSize="17sp"
-                        />
-
-                </LinearLayout>
-
-
-             <LinearLayout
-                 android:layout_marginTop="20dp"
-                 android:background="@color/Annadaan"
-                android:layout_marginStart="10dp"
-                 android:layout_marginEnd="10dp"
-                 android:layout_width="match_parent"
-                 android:layout_height="wrap_content"
-                 android:orientation="horizontal">
-
-                 <TextView
-
-                     android:layout_margin="10dp"
-                     android:gravity="center"
-                     android:padding="10dp"
-                     android:background="@drawable/textviewbg"
-                     android:layout_weight="1"
-                     android:layout_width="200dp"
-                     android:layout_height="100dp"
-                     android:textStyle="bold"
-                     android:textSize="17sp"
-                     android:text="Total food posted"
-                     /> <TextView
-
-                 android:layout_margin="10dp"
-                 android:gravity="center"
-                 android:padding="10dp"
-                 android:background="@drawable/textviewbg"
-                 android:layout_weight="1"
-                     android:layout_width="200dp"
-                     android:layout_height="100dp"
-                     android:textStyle="bold"
-                     android:textSize="17sp"
-                     android:text="Accepted Donations"
-                     />
-
-                 <TextView
-
-                     android:layout_width="200dp"
-                     android:layout_height="100dp"
-                     android:layout_margin="10dp"
-                     android:layout_weight="1"
-                     android:background="@drawable/textviewbg"
-                     android:gravity="center"
-                     android:padding="10dp"
-                     android:text="Pending Donations"
-                     android:textSize="17sp"
-                     android:textStyle="bold" />
-
-             </LinearLayout>
-
-                <LinearLayout
-                    android:layout_marginTop="-10dp"
-                    android:layout_marginStart="10dp"
-                    android:layout_marginEnd="10dp"
-                    android:background="@color/Annadaan"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:orientation="horizontal">
-                    <TextView
-                        android:textSize="17sp"
-                        android:id="@+id/foodpostednums"
-                        android:text="2"
-                        android:gravity="center"
-                        android:textColor="@color/white"
-                        android:layout_margin="10dp"
-                        android:background="@drawable/textviewbg"
-                        android:layout_weight="1"
-                        android:layout_width="200dp"
-                        android:layout_height="50dp"/>
-                    <TextView
-                        android:textSize="17sp"
-                        android:textColor="@color/white"
-                        android:id="@+id/foodacceptednums"
-                        android:text="2"
-                        android:gravity="center"
-                        android:layout_margin="10dp"
-                        android:background="@drawable/textviewbg"
-                        android:layout_weight="1"
-                        android:layout_width="200dp"
-                        android:layout_height="50dp"/>
-                    <TextView
-                        android:textSize="17sp"
-                        android:textColor="@color/white"
-                        android:id="@+id/foodpendingnums"
-                        android:text="2"
-                        android:gravity="center"
-                        android:layout_margin="10dp"
-                        android:background="@drawable/textviewbg"
-                        android:layout_weight="1"
-                        android:layout_width="200dp"
-                        android:layout_height="50dp"/>
-                </LinearLayout>
-                <Button
-                    android:id="@+id/logout"
+                <TextView
+                    android:id="@+id/vendorname"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_margin="50dp"
-                    android:textSize="20sp"
                     android:layout_gravity="center"
-
-                    android:background="@drawable/reject_button_bg"
-                    android:padding="5dp"
+                    android:layout_marginTop="12dp"
+                    android:text="Name"
+                    android:textColor="?attr/colorOnSurface"
+                    android:textSize="22sp"
                     android:textStyle="bold"
-                    android:text="Log out"
-                    android:textColor="@color/black"
-                    app:backgroundTint="@null"/>
+                    style="@style/TextAppearance.Material3.TitleLarge" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="16dp"
+                    android:layout_marginBottom="16dp"
+                    android:background="?attr/colorOutlineVariant" />
+
+                <!-- Info Rows -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:paddingVertical="8dp">
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Business Name"
+                        android:textColor="?attr/colorOnSurfaceVariant"
+                        android:textSize="14sp" />
+                    <TextView
+                        android:id="@+id/businessname"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:textAlignment="textEnd"
+                        android:text="—"
+                        android:textColor="?attr/colorOnSurface"
+                        android:textSize="14sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:paddingVertical="8dp">
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Email"
+                        android:textColor="?attr/colorOnSurfaceVariant"
+                        android:textSize="14sp" />
+                    <TextView
+                        android:id="@+id/email1"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:textAlignment="textEnd"
+                        android:text="—"
+                        android:textColor="?attr/colorOnSurface"
+                        android:textSize="14sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:paddingVertical="8dp">
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Contact"
+                        android:textColor="?attr/colorOnSurfaceVariant"
+                        android:textSize="14sp" />
+                    <TextView
+                        android:id="@+id/contact"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:textAlignment="textEnd"
+                        android:text="—"
+                        android:textColor="?attr/colorOnSurface"
+                        android:textSize="14sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
             </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
 
+        <!-- Stats Cards -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="horizontal"
+            android:weightSum="3">
 
-        </androidx.cardview.widget.CardView>
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="6dp"
+                app:cardCornerRadius="12dp"
+                app:cardBackgroundColor="?attr/colorPrimaryContainer"
+                app:cardElevation="0dp">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+                    <TextView
+                        android:id="@+id/foodpostednums"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="0"
+                        android:textColor="?attr/colorOnPrimaryContainer"
+                        android:textSize="24sp"
+                        android:textStyle="bold" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:gravity="center"
+                        android:text="Total\nPosted"
+                        android:textColor="?attr/colorOnPrimaryContainer"
+                        android:textSize="12sp" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
 
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="3dp"
+                android:layout_marginEnd="3dp"
+                app:cardCornerRadius="12dp"
+                app:cardBackgroundColor="?attr/colorSecondaryContainer"
+                app:cardElevation="0dp">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+                    <TextView
+                        android:id="@+id/foodacceptednums"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="0"
+                        android:textColor="?attr/colorOnSecondaryContainer"
+                        android:textSize="24sp"
+                        android:textStyle="bold" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:gravity="center"
+                        android:text="Accepted"
+                        android:textColor="?attr/colorOnSecondaryContainer"
+                        android:textSize="12sp" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
 
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="6dp"
+                app:cardCornerRadius="12dp"
+                app:cardBackgroundColor="?attr/colorTertiaryContainer"
+                app:cardElevation="0dp">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+                    <TextView
+                        android:id="@+id/foodpendingnums"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="0"
+                        android:textColor="?attr/colorOnTertiaryContainer"
+                        android:textSize="24sp"
+                        android:textStyle="bold" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:gravity="center"
+                        android:text="Pending"
+                        android:textColor="?attr/colorOnTertiaryContainer"
+                        android:textSize="12sp" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
 
+        <!-- Logout Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/logout"
+            style="@style/Widget.Annadaan.Button.Danger"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="32dp"
+            android:text="Log Out"
+            android:textSize="16sp"
+            app:cornerRadius="12dp" />
 
-    </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+</ScrollView>

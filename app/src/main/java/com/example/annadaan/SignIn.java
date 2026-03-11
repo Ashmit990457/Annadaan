@@ -34,7 +34,7 @@ public class SignIn extends AppCompatActivity {
         binding = ActivitySignInBinding.inflate(getLayoutInflater());
         setContentView(binding.getRoot());
 
-        checkAutoLogin();   // ✅ AUTO LOGIN FIRST
+        checkAutoLogin();
 
         setupCheckBoxes();
 

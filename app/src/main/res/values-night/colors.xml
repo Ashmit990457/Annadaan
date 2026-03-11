@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material 3 Color System - Dark Mode -->
+
+    <!-- Primary Colors -->
+    <color name="md_theme_light_primary">#81C784</color>
+    <color name="md_theme_light_on_primary">#003700</color>
+    <color name="md_theme_light_primary_container">#1B5E20</color>
+    <color name="md_theme_light_on_primary_container">#B1F8D8</color>
+
+    <!-- Secondary Colors -->
+    <color name="md_theme_light_secondary">#B1D8CE</color>
+    <color name="md_theme_light_on_secondary">#1D4E4A</color>
+    <color name="md_theme_light_secondary_container">#365A57</color>
+    <color name="md_theme_light_on_secondary_container">#DAF2EC</color>
+
+    <!-- Tertiary Colors -->
+    <color name="md_theme_light_tertiary">#FFCBB8</color>
+    <color name="md_theme_light_on_tertiary">#45291B</color>
+    <color name="md_theme_light_tertiary_container">#613C2F</color>
+    <color name="md_theme_light_on_tertiary_container">#FFDECC</color>
+
+    <!-- Error Colors -->
+    <color name="md_theme_light_error">#F9DEDC</color>
+    <color name="md_theme_light_on_error">#601410</color>
+    <color name="md_theme_light_error_container">#8C1D18</color>
+    <color name="md_theme_light_on_error_container">#F9DEDC</color>
+
+    <!-- Background and Surface Colors -->
+    <color name="md_theme_light_background">#1C1B1F</color>
+    <color name="md_theme_light_on_background">#E7E0EC</color>
+    <color name="md_theme_light_surface">#1C1B1F</color>
+    <color name="md_theme_light_on_surface">#E7E0EC</color>
+    <color name="md_theme_light_surface_variant">#49454E</color>
+    <color name="md_theme_light_on_surface_variant">#CAC7D0</color>
+    <color name="md_theme_light_surface_dim">#1C1B1F</color>
+    <color name="md_theme_light_surface_bright">#363033</color>
+    <color name="md_theme_light_surface_container_lowest">#0F0D13</color>
+    <color name="md_theme_light_surface_container_low">#251F26</color>
+    <color name="md_theme_light_surface_container">#2B2530</color>
+    <color name="md_theme_light_surface_container_high">#36303A</color>
+    <color name="md_theme_light_surface_container_highest">#413A44</color>
+
+    <!-- Neutral Colors -->
+    <color name="md_theme_light_neutral">#CAC7D0</color>
+    <color name="md_theme_light_on_neutral">#313033</color>
+    <color name="md_theme_light_neutral_variant">#CAC7D0</color>
+    <color name="md_theme_light_on_neutral_variant">#49454E</color>
+
+    <!-- Outline Colors -->
+    <color name="md_theme_light_outline">#938F99</color>
+    <color name="md_theme_light_outline_variant">#49454E</color>
+
+    <!-- Additional Semantic Colors -->
+    <color name="md_theme_light_success">#81C784</color>
+    <color name="md_theme_light_warning">#FFB74D</color>
+
+    <!-- Inverse Colors (for snackbars, etc.) -->
+    <color name="md_theme_light_inverse_surface">#E7E0EC</color>
+    <color name="md_theme_light_inverse_on_surface">#313033</color>
+    <color name="md_theme_light_inverse_primary">#2E7D32</color>
+
+    <!-- Legacy color references for compatibility -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="Annadaan">#81C784</color>
+</resources>

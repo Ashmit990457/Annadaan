@@ -9,7 +9,6 @@ import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
 
-import com.airbnb.lottie.L;
 import com.example.annadaan.ApiResponse.AcceptedFoodModel;
 import com.example.annadaan.R;
 
